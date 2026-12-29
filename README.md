@@ -159,3 +159,5 @@ accuracy or equal behavior across model providers.
 
 A small workflow smoke evaluation is recorded in [evals/results.md](evals/results.md).
 GitHub Actions runs the regression suite on Linux/macOS with Python 3.9 and 3.12.
+
+[Explore all four agent skills · Barcha skilllar](https://github.com/sarvarbekyusupov/agent-skills)
